@@ -12,6 +12,7 @@ We largely agree with the Google guidelines here, so please follow them. A few r
 We consider the Google guidelines to be too conservative about this. It is okay to use templates when:
 * performance is an issue
 * it greatly reduces the amount of code / makes the interface much more flexible
+
 However remain careful when using them as they increase executable size and compilation time. When possible, prefer explicit template instantiation to huge header files.
 
 ## Implementing methods in .h files and inlining
