@@ -30,11 +30,10 @@ We try to keep unit test coverage high. If you add a new functionality, please w
 The Google guidelines generally apply. Watch out for the following:
 * use 2-space indentation
 * namespaces do not introduce an extra indentation level
-* `public:`, `private:`, `protected:` in class definitions are not indented with respect to the `class` keyword.
 * limit vertical whitespaces. This is achieved by avoiding extra blank lines (except when then truly help readability) and by avoiding returns before opening braces.
 
 ## Include guards
-All header files are protected by an include guard, which consists of a project prefix (in our case `BM_`) followed by the file name. Look at existing header files for guidance.
+All header files are protected by an include guard, which consists of a project prefix followed by the file name. Look at existing header files for guidance.
 
 ## Apache license header
 Do not forget to include it in each new source file!
