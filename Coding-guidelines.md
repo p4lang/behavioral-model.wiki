@@ -23,6 +23,9 @@ Do not explicitly use the `inline` keyword, let the compiler make the decision.
 Please follow [H. Sutter's guidelines on virtuality](http://www.gotw.ca/publications/mill18.htm). In particular, try to keep public interfaces non-virtual.
 When using virtual functions in critical parts of the code, keep in mind the performance overhead. In particular, virtual function calls cannot be inlined.
 
+## Prefer alias declarations (`using`) to `typedef`'s
+For the sake of consistency. `typedef`'s don't support templatization, but alias declarations do.
+
 ## Unit tests
 We try to keep unit test coverage high. If you add a new functionality, please write corresponding class unit tests. We will soon introduce a Github status check measuring code coverage for each new pull requests. Pull requests with insufficient coverage (< 80%) will be rejected.
 
